@@ -30,5 +30,3 @@ if __name__ == '__main__':  # Corrigido: eram asteriscos duplos
     # app.run() inicia o servidor web.
     # debug=True ativa o modo de depuração, que reinicia o servidor automaticamente
     # a cada alteração no código e mostra mensagens de erro detalhadas no navegador.
-    app.run(debug=True)
-    print("Servidor rodando...")
