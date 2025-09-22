@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Reviews{% endblock %}
+
+{% block conteudo %}
+    <h1>Últimas Reviews</h1>
+    <hr>
+    {% for review in reviews %}
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">{{ review.titulo }} - <span class="text-muted">Nota: {{ review.nota }}</span></h5>
+                <p class="card-text">{{ review.resumo }}</p>
+            </div>
+        </div>
+    {% endfor %}
+{% endblock %}
